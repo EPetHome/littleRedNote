@@ -1,0 +1,17 @@
+app:
+  name: "littleRedNote"
+  debug: false
+
+auth:
+  access_token_expire_minutes: 30
+  refresh_token_expire_days: 7
+
+session:
+  timeout_minutes: 10
+  cleanup_interval_minutes: 5
+
+upload:
+  max_file_size_mb: 5
+  allowed_extensions: ["jpg", "jpeg", "png", "webp"]
+  max_files_per_session: 3
+  upload_dir: "uploads"

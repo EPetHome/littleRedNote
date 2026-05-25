@@ -1,0 +1,14 @@
+deepseek:
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-chat"
+  timeout_seconds: 30
+  max_retries: 2
+  retry_delay_seconds: 1
+  temperature: 0.9
+  top_p: 0.9
+
+generation:
+  title_count: 5
+  body_count: 3
+  tag_count: 5
+  auto_mode_pick: 2
